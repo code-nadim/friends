@@ -1,0 +1,25 @@
+{
+  "name": "friends",
+  "version": "1.0.0",
+  "main": "index.js",
+"scripts": {
+  "client": "cd client && npm run dev",
+  "server": "cd server && npm run dev",
+  "start": "concurrently \"npm run server\" \"npm run client\""
+}
+,
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "mongoose": "^8.17.1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0",
+    "nodemon": "^3.1.10"
+  }
+}
